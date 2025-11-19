@@ -1,0 +1,81 @@
+.small{
+    font: italic 46px sans-serif;
+    font-weight: 500;
+    animation-name: block4;
+    animation-delay: 30ms;
+    animation-duration: 3s;
+    animation-iteration-count: 1;
+}
+.kursive{
+    font: italic 70px serif;
+    stroke: rgb(29, 32, 240);
+    fill: rgba(26, 16, 219, 0.953);
+    animation-name: block4;
+    animation-delay: 30ms;
+    animation-duration: 3s;
+    animation-iteration-count: 1;
+}
+.heavy{
+    font: bold 65px sans-serif;
+    fill: rgb(3, 5, 67);
+    animation-name: block4;
+    animation-delay: 30ms;
+    animation-duration: 3s;
+    animation-iteration-count: 1;
+}
+
+@keyframes block4 {
+    0% {
+        transform: translateX(1000px);
+    }
+    100% {
+        transform: translateX(0px);
+    }
+}
+.ana1{
+    opacity: 9%;
+    animation-name: block;
+    animation-delay: 30ms;
+    animation-duration: 3s;
+    animation-iteration-count: 1;
+}
+
+@keyframes block {
+    0% {
+        transform: translateY(1000px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+.ana2{
+    opacity: 12%;
+    animation-name: block2;
+    animation-delay: 30ms;
+    animation-duration: 3s;
+    animation-iteration-count: 1;
+}
+
+@keyframes block2 {
+    0% {
+        transform: translateY(-500px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+.ana3{
+    animation-name: block3;
+    animation-delay: 30ms;
+    animation-duration: 3s;
+    animation-iteration-count: 1;
+}
+
+@keyframes block3 {
+    0% {
+        transform: translateX(-500px);
+    }
+    100% {
+        transform: translateX(0px);
+    }
+}
